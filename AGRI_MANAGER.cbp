@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="AGRI_MANAGER" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/AGRI_MANAGER" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/AGRI_MANAGER" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+		</Compiler>
+		<Unit filename="categorie.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="categorie.h" />
+		<Unit filename="commande.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="commande.h" />
+		<Unit filename="common.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="common.h" />
+		<Unit filename="date.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="date.h" />
+		<Unit filename="main.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="mes_modules.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="mes_modules.h" />
+		<Unit filename="pertes.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="pertes.h" />
+		<Unit filename="producer.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="producer.h" />
+		<Unit filename="produit.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="produit.h" />
+		<Unit filename="struct.h" />
+		<Unit filename="utilisateur.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="utilisateur.h" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
