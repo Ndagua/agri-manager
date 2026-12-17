@@ -1,0 +1,20 @@
+# Binaires et fichiers objets
+*.o
+*.obj
+*.exe
+*.out
+bin/
+obj/
+
+# Sauvegardes Code::Blocks
+*.cbp.bak
+*.layout.bak
+
+# Données et rapports générés au lancement
+DATABASE/
+REPORTS/
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
