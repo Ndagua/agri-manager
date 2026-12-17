@@ -9,9 +9,7 @@ produits, les commandes, les livraisons et les pertes, avec calcul automatique d
 
 💻 **Stack** : C (C11), stockage local par fichiers binaires, Code::Blocks
 
-<!-- TODO : ajouter une capture du terminal en action
 ![Capture du terminal](docs/capture-terminal.png)
--->
 
 ## 🎯 Objectifs
 
